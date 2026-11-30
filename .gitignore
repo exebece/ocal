@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# local reference screenshots and snapshots saved by the program
+ref/
+ocal_[0-9]*_raw.png
+ocal_[0-9]*_view.png
+ocal_[0-9]*_overlay.png
